@@ -1,0 +1,92 @@
+﻿/* 🌟 RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* 🌟 NỀN TRANG */
+body {
+    background: url(../images/2.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* 🌟 KHUNG CHỨA */
+.container {
+    width: 50%;
+    background: #eeeeee;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* 🌟 TIÊU ĐỀ */
+h2 {
+    font-size: 22px;
+    color: #ff3333;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 18px;
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+/* 🌟 BẢNG THÔNG TIN */
+table {
+    width: 90%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    color: #2c3e50;
+    font-weight: 600;
+    width: 30%;
+}
+
+/* 🌟 NÚT BẤM */
+.actions {
+    margin-top: 20px;
+}
+
+.btn-delete {
+    background: #ff3333;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+    .btn-delete:hover {
+        background: #990000;
+    }
+
+.btn-cancel {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #3498db;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+    .btn-cancel:hover {
+        text-decoration: underline;
+        color: #217dbb;
+    }

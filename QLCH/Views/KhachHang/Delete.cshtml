@@ -1,0 +1,41 @@
+﻿@model QLCH.Models.KHACHHANG
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Xóa khách hàng</title>
+    <link href="~/Css/Delete.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <h2>Bạn có chắc chắn muốn xóa khách hàng này không?</h2>
+
+        <div class="customer-info">
+            <h3>Thông tin khách hàng</h3>
+            <table>
+                <tr><th>Mã KH</th> <td>@Html.DisplayFor(model => model.MaKH)</td></tr>
+                <tr><th>Họ tên</th> <td>@Html.DisplayFor(model => model.HoTen)</td></tr>
+                <tr><th>Địa chỉ</th> <td>@Html.DisplayFor(model => model.DiaChi)</td></tr>
+                <tr><th>SĐT</th> <td>@Html.DisplayFor(model => model.SDT)</td></tr>
+                <tr><th>Ngày sinh</th> <td>@Html.DisplayFor(model => model.NgSinh)</td></tr>
+                <tr><th>Ngày đặt hàng</th> <td>@Html.DisplayFor(model => model.NgDH)</td></tr>
+                <tr><th>Tổng tiền</th> <td>@Html.DisplayFor(model => model.DSO)</td></tr>
+            </table>
+        </div>
+            <form method="post">
+                @Html.AntiForgeryToken()
+                <input type="hidden" name="MaKH" value="@Html.DisplayFor(model => model.MaKH)" />
+                <div class="actions">
+                    <button type="submit" class="btn-delete">Xóa</button>
+                    <a href="@Url.Action("DocBangKH")" class="btn-cancel">Quay lại</a>
+                </div>
+            </form>
+    </div>
+</body>
+</html>

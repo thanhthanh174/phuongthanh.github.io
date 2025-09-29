@@ -1,0 +1,77 @@
+﻿@model IEnumerable<QLCH.Models.CTHD>
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>DocBangCTHD</title>
+    <link href="~/Css/CTHD.css" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Mrs.Dobi .</div>
+        <nav>
+            <ul>
+                <li><a href="https://localhost:44367/Admin/HomeAdmin/Index">Trang chủ</a></li>
+                <li><a href="https://localhost:44367/khachhang/DocBangKH">Khách hàng</a></li>
+                <li><a href="https://localhost:44367/nhanvien/docbangnv">Nhân viên</a></li>
+                <li><a href="https://localhost:44367/sanpham/docbangsp">Sản phẩm</a></li>
+                <li><a href="https://localhost:44367/HoaDon/DocBangHD">Hóa đơn</a></li>
+                <li><a class="CTHD" href="https://localhost:44367/cthd/docbangcthd">Chi tiết hóa đơn</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <table class="table">
+        <tr>
+            <th>
+                Số hóa đơn
+            </th>
+            <th>
+                Mã SP
+            </th>
+            <th>
+                Số lượng
+            </th>
+            <th></th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SoHD)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.MaSP)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SL)
+                </td>
+                <td class="action-links">
+                    <a>
+                        @Html.ActionLink("Thêm", "Add", new { /* id=item.PrimaryKey */ })
+                    </a>
+
+                    <a>
+                        @Html.ActionLink("Sửa", "Edit", new { id = item.SoHD, MaSP = item.MaSP }, null)
+                    </a>
+
+                    <a>
+                        @Html.ActionLink("Xóa", "Delete", new { id = item.SoHD, MaSP = item.MaSP })
+                    </a>
+
+                </td>
+            </tr>
+        }
+
+    </table>
+</body>
+</html>

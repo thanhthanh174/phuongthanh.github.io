@@ -1,0 +1,123 @@
+﻿body {
+    min-height: 100vh;
+    display: flex;
+    background-image: url('2.jpg');
+}
+
+/* Header */
+header {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    height: 70px;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    nav ul li {
+        margin: 0 15px;
+    }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            align-items: center;
+        }
+
+            nav ul li a:hover {
+                color: #CC3366;
+            }
+
+            nav ul li a.TC {
+                background: #CC99CC;
+            }
+
+/* Sidebar */
+.sidebar {
+    background: linear-gradient(to bottom, #2c3e50, #8e44ad);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: calc(100vh - 80px); /* trừ phần header nếu có */
+    padding: 20px;
+    color: white;
+    margin-top: 73px;
+    width: 280px;
+}
+
+    .sidebar.mb-4 {
+        text-align: center;
+    }
+
+    .sidebar a {
+        color: white;
+        text-decoration: none;
+        padding: 12px 16px;
+        display: block;
+        border-radius: 8px;
+        transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+        .sidebar a:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            transform: translateX(5px);
+        }
+
+        .sidebar a.active {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Đăng xuất ở dưới cùng */
+        .sidebar a.text-danger {
+            margin-top: auto;
+            color: #f8d7da;
+        }
+
+            .sidebar a.text-danger:hover {
+                background-color: rgba(255, 0, 0, 0.2);
+                color: white;
+            }
+
+/* Content */
+.content {
+    margin-left: 250px;
+    padding: 24px;
+    min-height: 100vh;
+    color: #333;
+    margin-top: 90px;
+}
+
+/* Nội dung chính box */
+.main-box {
+    background-color: white;
+    padding: 24px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    border-radius: 16px;
+}
+
+/* Navbar */
+.navbar {
+    border-radius: 12px;
+}
+

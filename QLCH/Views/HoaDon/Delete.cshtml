@@ -1,0 +1,39 @@
+﻿@model QLCH.Models.HOADON
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Xóa hóa đơn</title>
+    <link href="~/Css/Delete.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <h2>Bạn có chắc chắn muốn xóa hóa đơn này không?</h2>
+
+        <div class="customer-info">
+            <h3>Thông tin hóa đơn</h3>
+            <table>
+                <tr><th>Số hóa đơn</th> <td>@Html.DisplayFor(model => model.SoHD)<td></tr>
+                <tr><th>Ngày hóa đơn</th> <td>@Html.DisplayFor(model => model.NgHD)</td></tr>
+                <tr><th>Mã KH</th> <td>@Html.DisplayFor(model => model.MaKH)</td></tr>
+                <tr><th>Mã NV</th> <td>@Html.DisplayFor(model => model.MaNV)</td></tr>
+                <tr><th>Tổng bill</th> <td>@Html.DisplayFor(model => model.Tong)</td></tr>
+            </table>
+        </div>
+        <form method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" name="SoHD" value="@Html.DisplayFor(model => model.SoHD)" />
+            <div class="actions">
+                <button type="submit" class="btn-delete">Xóa</button>
+                <a href="@Url.Action("DocBangHD")" class="btn-cancel">Quay lại</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

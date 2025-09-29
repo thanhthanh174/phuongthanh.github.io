@@ -1,0 +1,196 @@
+﻿/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+    background: url(../images/2.jpg);
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    height: 70px;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    nav ul li {
+        margin: 0 15px;
+    }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            align-items: center;
+        }
+            nav ul li a:hover {
+                color: #CC3366;
+            }
+            nav ul li a.TC {
+                background: #CC99CC;
+            }
+
+/* Banner */
+.banner {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.banner-text {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.banner h1 {
+    font-size: 3rem;
+}
+
+.banner p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    background: #CCCCFF;
+    padding: 10px 20px;
+    color: black;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+    .btn:hover {
+        background: #CCCCFF;
+        color: #ff0000;
+    }
+
+/* Login Box */
+.login-box {
+    display: none;
+    position: relative;
+    width: 380px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+    /*hiệu ứng khi hiển thị*/
+    .login-box.show {
+        display: block;
+    }
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    font-size: 22px;
+    cursor: pointer;
+    color: white;
+}
+
+.input-box {
+    position: relative;
+    margin: 20px 0;
+}
+
+    .input-box input {
+        width: 100%;
+        padding: 12px;
+        background: transparent;
+        border: 2px solid rgba(255, 255, 255, 0.5);
+        border-radius: 8px;
+        font-size: 16px;
+        color: white;
+        outline: none;
+    }
+
+        .input-box input::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+/* Button */
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #eca5fc;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+    .btn-login:hover {
+        background: linear-gradient(135deg, #ff884d, #ff5733);
+        box-shadow: 0 4px 10px rgba(255, 136, 77, 0.5);
+        transform: scale(1.05);
+    }
+
+/* Forgot Password & Signup */
+.forgot-signup {
+    margin-top: 15px;
+    font-size: 14px;
+    color: white;
+}
+
+    .forgot-signup a {
+        color: #ff884d;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+        .forgot-signup a:hover {
+            text-decoration: underline;
+        }
+
+.container body-content.dulieu.p {
+    color: black;
+}
+
+.container body-content.goc.p {
+    color: black;
+}
+
+

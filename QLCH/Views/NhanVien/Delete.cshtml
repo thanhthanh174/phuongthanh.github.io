@@ -1,0 +1,37 @@
+﻿@model QLCH.Models.NHANVIEN
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Xóa nhân viên</title>
+    <link href="~/Css/Delete.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <h2>Bạn có chắc chắn muốn xóa khách hàng này không?</h2>
+
+        <div class="customer-info">
+            <h3>Thông tin nhân viên</h3>
+            <table>
+                <tr><th>Mã NV</th> <td>@Html.DisplayFor(model => model.MaNV)</td></tr>
+                <tr><th>Họ tên</th> <td>@Html.DisplayFor(model => model.HoTen)</td></tr>
+                <tr><th>SĐT</th> <td>@Html.DisplayFor(model => model.SDT)</td></tr>
+                <tr><th>Ngày làm việc</th> <td>@Html.DisplayFor(model => model.NgLV)</td></tr>
+            </table>
+            <form method="post">
+                @Html.AntiForgeryToken()
+                <input type="hidden" name="MaKH" value="@Html.DisplayFor(model => model.MaNV)" />
+                <div class="actions">
+                    <button type="submit" class="btn-delete">Xóa</button>
+                    <a href="@Url.Action("DocBangNV")" class="btn-cancel">Quay lại</a>
+                </div>
+            </form>
+        </div>
+</body>
+</html>
